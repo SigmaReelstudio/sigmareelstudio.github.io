@@ -5,36 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <style>
-    body, html {
-      margin: 0;
-      padding: 0;
-      height: 100%;
-      font-family: Arial, sans-serif;
-      overflow: hidden;
-    }
 
-    /* Background Video */
-    video {
-      position: fixed;
-      top: 0;
-      left: 0;
-      min-width: 100%;
-      min-height: 100%;
-      object-fit: cover;
-      z-index: -1;
-    }
+body {
+  margin:0;
+  font-family: Arial;
+  height:100vh;
+  background: linear-gradient(-45deg, #000000, #1a0033, #000000, #330066);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  color:white;
+  text-align:center;
+}
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+    
+
+ 
+  
 
     /* Dark overlay */
-    .overlay {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: rgba(0,0,0,0.6);
-      z-index: 0;
-    }
-
+    
     /* Content */
     .content {
       position: relative;
@@ -86,22 +80,8 @@
 <body>
 
   <!-- 🔥 Background Video (Loop Auto Play) -->
-  body {
-  margin:0;
-  font-family: Arial;
-  height:100vh;
-  background: linear-gradient(-45deg, #000000, #1a0033, #000000, #330066);
-  background-size: 400% 400%;
-  animation: gradientMove 10s ease infinite;
-  color:white;
-  text-align:center;
-}
-
-@keyframes gradientMove {
-  0% {background-position: 0% 50%;}
-  50% {background-position: 100% 50%;}
-  100% {background-position: 0% 50%;}
-}
+  
+  
 
 
   <div class="content">
