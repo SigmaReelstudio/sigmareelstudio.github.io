@@ -86,11 +86,23 @@
 <body>
 
   <!-- 🔥 Background Video (Loop Auto Play) -->
-  <video autoplay muted loop playsinline>
-    <source src="https://cdn.coverr.co/videos/coverr-night-city-drive-1566/1080p.mp4" type="video/mp4">
-  </video>
+  body {
+  margin:0;
+  font-family: Arial;
+  height:100vh;
+  background: linear-gradient(-45deg, #000000, #1a0033, #000000, #330066);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+  color:white;
+  text-align:center;
+}
 
-  <div class="overlay"></div>
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
 
   <div class="content">
     <h1>SigmaReel Studio 🎬</h1>
